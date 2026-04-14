@@ -1,0 +1,17 @@
+{% extends "layouts/base.html" %}
+
+{% block content %}
+
+    <h1>Tasks</h1>
+
+    {% if tasks %}
+        <ul class="task-list">
+        {% for task in tasks %}
+            {% include 'tasks/task_item.html' with task=task %}
+        {% endfor %}
+        </ul>
+    {% else %}
+        <p>No tasks found.</p>
+    {% endif %}
+
+{% endblock %}

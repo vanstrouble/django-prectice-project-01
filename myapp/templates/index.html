@@ -1,0 +1,17 @@
+{% extends 'layouts/base.html' %}
+
+{% load static %}
+
+{% block content %}
+
+<div style="display: flex; align-items: center; gap: 10px;">
+    <img src="{% static 'ducky.png' %}" alt="Placeholder Image" style="width: 45px;">
+    <h1 style="margin: 0;">{{ title }}</h1>
+</div>
+
+<p>This is the main page of the application. Here you can find links to various sections of the site.</p>
+<p>Use the navigation bar above to explore the different features and sections of the application.</p>
+<p>Feel free to check out the projects and tasks sections to see what is currently being worked on, or create new tasks and projects to get started!</p>
+
+
+{% endblock content %}

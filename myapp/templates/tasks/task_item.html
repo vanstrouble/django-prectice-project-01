@@ -1,0 +1,20 @@
+<li class="task-card">
+    <div class="task-content">
+        <strong class="task-title">{{ task.title }} - [{{ task.project.name }}]</strong>
+        <span class="task-description">{{ task.description }}</span>
+    </div>
+    <div class="task-actions">
+        {% if task.completed %}
+        <button type="button" class="task-btn task-btn-success is-filled">
+            Completed
+        </button>
+        {% else %}
+        <button type="button" class="task-btn task-btn-success">
+            Done
+        </button>
+        {% endif %}
+        <button type="button" class="task-btn task-btn-danger">
+            Delete
+        </button>
+    </div>
+</li>
